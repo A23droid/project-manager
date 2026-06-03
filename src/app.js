@@ -19,9 +19,11 @@ app.use(cors({
 // import the routes
 import healthCheckRouter from "./routes/healthcheck.routes.js"
 import authRouter from "./routes/auth.routes.js"
+import projectRouter from "./routes/project.routes.js"
 
 app.use("/api/v1/healthcheck", healthCheckRouter)
 app.use("/api/v1/auth", authRouter) // prd mentioned /api/v1/auth/register
+app.use("/api/v1/projects", projectRouter)
 
 app.get('/', (req, res) => {
     res.send('Home page :)')
